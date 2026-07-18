@@ -1,0 +1,141 @@
+{
+    "name": "VioletSkies",
+    "description": "Same thing, Same thing. (Dark Purple Edition)",
+    "authors": [
+        {
+            "name": "Ari",
+            "id": "639959347518242821"
+        }
+    ],
+    "semanticColors": {
+        "HEADER_PRIMARY": [
+            "#e2deff"
+        ],
+        "HEADER_SECONDARY": [
+            "#b9b3e6"
+        ],
+        "TEXT_NORMAL": [
+            "#e2deff"
+        ],
+        "TEXT_MUTED": [
+            "#8c84bd"
+        ],
+        "TEXT_DANGER": [
+            "#9d8cf2"
+        ],
+        "TEXT_LINK": [
+            "#b3a8ff"
+        ],
+        "INTERACTIVE_NORMAL": [
+            "#8c84bd"
+        ],
+        "INTERACTIVE_HOVER": [
+            "#e2deff"
+        ],
+        "INTERACTIVE_ACTIVE": [
+            "#ffffff"
+        ],
+        "INTERACTIVE_MUTED": [
+            "#4c437a"
+        ],
+        "BACKGROUND_PRIMARY": [
+            "#110a24"
+        ],
+        "BACKGROUND_SECONDARY": [
+            "#1b123a"
+        ],
+        "BACKGROUND_SECONDARY_ALT": [
+            "#1b123a"
+        ],
+        "BACKGROUND_TERTIARY": [
+            "#0d071c"
+        ],
+        "BACKGROUND_ACCENT": [
+            "#251a4f"
+        ],
+        "BACKGROUND_FLOATING": [
+            "#1b123aae"
+        ],
+        "BACKGROUND_MOBILE_PRIMARY": [
+            "#110a24"
+        ],
+        "BACKGROUND_MOBILE_SECONDARY": [
+            "#1b123a"
+        ],
+        "BACKGROUND_NESTED_FLOATING": [
+            "#1b123a"
+        ],
+        "BACKGROUND_MESSAGE_HOVER": [
+            "#1b123a40"
+        ],
+        "BACKGROUND_MODIFIER_HOVER": [
+            "#251a4f60"
+        ],
+        "BACKGROUND_MODIFIER_SELECTED": [
+            "#3e2e80"
+        ],
+        "BACKGROUND_MODIFIER_ACCENT": [
+            "#1b123a"
+        ],
+        "SCROLLBAR_THIN_THUMB": [
+            "#251a4f"
+        ],
+        "SCROLLBAR_THIN_TRACK": [
+            "transparent"
+        ],
+        "SCROLLBAR_AUTO_THUMB": [
+            "#110a24"
+        ],
+        "SCROLLBAR_AUTO_TRACK": [
+            "#110a24"
+        ],
+        "KEYBOARD": [
+            "#110a24"
+        ],
+        "CHANNELTEXTAREA_BACKGROUND": [
+            "#1b123a"
+        ],
+        "CHANNEL_ICON": [
+            "#8c84bd"
+        ],
+        "CHANNELS_DEFAULT": [
+            "#8c84bd"
+        ],
+        "CHAT_BACKGROUND": [
+            "#110a24"
+        ]
+    },
+    "rawColors": {
+        "PRIMARY": "#110a24",
+        "PRIMARY_100": "#e2deff",
+        "PRIMARY_200": "#b9b3e6",
+        "PRIMARY_300": "#8c84bd",
+        "PRIMARY_360": "#625899",
+        "PRIMARY_400": "#4c437a",
+        "PRIMARY_500": "#1b123a",
+        "PRIMARY_600": "#110a24",
+        "PRIMARY_630": "#0d071c",
+        "PRIMARY_660": "#0d071c",
+        "PRIMARY_700": "#1b123a",
+        "PRIMARY_800": "#110a24",
+        "PRIMARY_900": "#0d071c",
+        "YELLOW_300": "#9d8cf2",
+        "BRAND_260": "#b3a8ff",
+        "BRAND_360": "#9d8cf2",
+        "BRAND_500": "#624ec2",
+        "BRAND_560": "#46359c",
+        "GREEN_360": "#48c774",
+        "RED_400": "#ff3860",
+        "ORANGE_345": "#ffdd57",
+        "RED_560": "#f14668",
+        "GREEN_345": "#48c774",
+        "BLUE_345": "#3298dc",
+        "WHITE_500": "#e2deff"
+    },
+    "background": {
+        "blur": 0,
+        "url": "https://w0.peakpx.com/wallpaper/166/756/HD-wallpaper-mystery-night-minimalist-landscape-colour-mountain-pink-purple-forest-magenta-night-sky-amoled-dark-2d-gibranibang.jpg",
+        "alpha": 0.67
+    },
+    "spec": 2
+}
